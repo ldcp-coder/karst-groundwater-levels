@@ -1,0 +1,7 @@
+{
+  "downloaded_utc": "2026-12-30T13:31:15+00:00",
+  "source": "https://api.waterdata.usgs.gov/ogcapi/v0/collections",
+  "last_day_kept": "2026-09-30",
+  "wells": 12,
+  "daily_values": 156728
+}
